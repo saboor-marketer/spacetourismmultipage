@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Tourism</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="24" fill="white"/>
+                <path d="M24 0C10.745 0 0 10.745 0 24s10.745 24 24 24 24-10.745 24-24S37.255 0 24 0zm0 45C12.42 45 3 35.58 3 24S12.42 3 24 3s21 9.42 21 21-9.42 21-21 21zm-2.5-13.5h5v5h-5v-5zm0-20h5v17.5h-5V11.5z" fill="#0B0D17"/>
+            </svg>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" data-page="home">
+                        <span class="nav-number">00</span>
+                        HOME
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="destinations">
+                        <span class="nav-number">01</span>
+                        DESTINATIONS
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="crew">
+                        <span class="nav-number">02</span>
+                        CREW
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="technology">
+                        <span class="nav-number">03</span>
+                        TECHNOLOGY
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <button class="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="main">
+        <!-- Home Page -->
+        <section class="page active" id="home">
+            <div class="content-container">
+                <div class="text-content">
+                    <p class="subtitle">SO, YOU WANT TO TRAVEL TO</p>
+                    <h1 class="title">SPACE</h1>
+                    <p class="description">
+                        Let's face it; if you want to go to space, you might as well genuinely go to outer space and not hover kind of on the edge of it. Well sit back, and relax because we'll give you a truly out of this world experience!
+                    </p>
+                    <button class="explore-btn">EXPLORE</button>
+                </div>
+                <div class="image-content">
+                    <div class="planet"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Page -->
+        <section class="page" id="destinations">
+            <div class="content-container">
+                <div class="text-content">
+                    <p class="page-title"><span class="page-number">01</span> PICK YOUR DESTINATION</p>
+                    <div class="tabs">
+                        <button class="tab active" data-destination="0">MOON</button>
+                        <button class="tab" data-destination="1">MARS</button>
+                        <button class="tab" data-destination="2">EUROPA</button>
+                        <button class="tab" data-destination="3">TITAN</button>
+                    </div>
+                    <div class="destination-info">
+                        <h2 class="destination-name">MOON</h2>
+                        <p class="destination-description">See our planet as you've never seen it before. A perfect relaxing trip away to help regain perspective and come back refreshed. While you're there, take in some history by visiting the Luna 2 and Apollo 11 landing sites.</p>
+                        <div class="destination-stats">
+                            <div class="stat">
+                                <p class="stat-label">AVG. DISTANCE</p>
+                                <p class="stat-value">384,400 KM</p>
+                            </div>
+                            <div class="stat">
+                                <p class="stat-label">EST. TRAVEL TIME</p>
+                                <p class="stat-value">3 DAYS</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="image-content">
+                    <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=500&h=500&fit=crop" alt="Moon" class="destination-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Crew Page -->
+        <section class="page" id="crew">
+            <div class="content-container">
+                <div class="text-content">
+                    <p class="page-title"><span class="page-number">02</span> MEET YOUR CREW</p>
+                    <div class="crew-info">
+                        <p class="crew-role">COMMANDER</p>
+                        <h2 class="crew-name">DOUGLAS HURLEY</h2>
+                        <p class="crew-bio">Douglas Gerald Hurley is an American engineer, former Marine Corps pilot and former NASA astronaut. He launched into space for the third time as commander of Crew Dragon Demo-2.</p>
+                    </div>
+                    <div class="tabs">
+                        <button class="tab active" data-crew="0"></button>
+                        <button class="tab" data-crew="1"></button>
+                        <button class="tab" data-crew="2"></button>
+                        <button class="tab" data-crew="3"></button>
+                    </div>
+                </div>
+                <div class="image-content">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop" alt="Douglas Hurley" class="crew-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Page -->
+        <section class="page" id="technology">
+            <div class="content-container">
+                <div class="text-content">
+                    <p class="page-title"><span class="page-number">03</span> SPACE LAUNCH 101</p>
+                    <div class="tabs">
+                        <button class="tab active" data-technology="0">1</button>
+                        <button class="tab" data-technology="1">2</button>
+                        <button class="tab" data-technology="2">3</button>
+                    </div>
+                    <div class="technology-info">
+                        <p class="technology-subtitle">THE TERMINOLOGY...</p>
+                        <h2 class="technology-name">LAUNCH VEHICLE</h2>
+                        <p class="technology-description">A launch vehicle or carrier rocket is a rocket-propelled vehicle used to carry a payload from Earth's surface to space, usually to Earth orbit or beyond. Our WEB-X carrier rocket is the most powerful in operation. Standing 150 metres tall, it's quite an awe-inspiring sight on the launch pad.</p>
+                    </div>
+                </div>
+                <div class="image-content">
+                    <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?w=500&h=500&fit=crop" alt="Launch Vehicle" class="technology-image">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
